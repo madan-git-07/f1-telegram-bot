@@ -76,6 +76,6 @@ See requirements.txt for the full pinned list; the main ones are:
 
 
 ### Notes:
-1. Driver and constructor standings currently display only the top 11 entries. You can change it for any no. of standings upto 22 (as there are 22 drivers in the grid) by changing [:11] from standings.py. But for Constructor Champiaoship don't change it to more than 11 (as there 11 11 teams). 
+1. Driver and constructor standings currently display only the top 11 entries. You can change it for any no. of standings upto 22 (as there are 22 drivers in the grid) by changing [:11] from standings.py. But for Constructor Champiaoship don't change it to more than 11 (as there only 11 teams). 
 2. Session times are hardcoded to convert to IST (Asia/Kolkata) in schedule.py — change the timezone there if you want a different local time.
 3. FastF1 caches schedule data locally in a cache/ folder, which is git-ignored.
